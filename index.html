@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main class="card">
+    <form id="search-form" class="search-bar">
+      <label for="login-input">Search login</label>
+      <input
+        type="text"
+        id="login-input"
+        placeholder="e.g. mojombo"
+        autocomplete="off"
+        required
+      />
+      <button type="submit">Search</button>
+    </form>
+
+    <p id="status-message" class="status" aria-live="polite"></p>
+
+    <section id="profile-view" class="profile hidden">
+      <div class="profile-left">
+        <img id="avatar" src="" alt="Profile photo" class="avatar" />
+        <div class="meta-row">
+          <span class="label">Name:</span>
+          <span id="name" class="value"></span>
+        </div>
+        <div class="meta-row">
+          <span class="label">Login:</span>
+          <span id="login" class="value"></span>
+        </div>
+      </div>
+
+      <div class="profile-right">
+        <div class="info-row">
+          <span class="label">Url to github:</span>
+          <a id="html-url" href="#" target="_blank" rel="noopener noreferrer" class="link"></a>
+        </div>
+        <div class="info-row">
+          <span class="label">Blog:</span>
+          <a id="blog-url" href="#" target="_blank" rel="noopener noreferrer" class="link"></a>
+          <span id="blog-empty" class="muted hidden">No Blog</span>
+        </div>
+        <div class="info-row">
+          <span class="label">Location:</span>
+          <span id="location" class="value"></span>
+        </div>
+        <div class="info-row">
+          <span class="label">Email:</span>
+          <span id="email" class="value"></span>
+        </div>
+        <div class="info-row stats-row">
+          <div>
+            <span class="label">Followers:</span>
+            <span id="followers" class="stat-num"></span>
+          </div>
+          <div>
+            <span class="label">Following</span>
+            <span id="following" class="stat-num"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
